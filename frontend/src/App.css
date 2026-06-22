@@ -1,0 +1,108 @@
+/* Background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  z-index: -1;
+}
+
+/* Main card */
+.container {
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 20px;
+  width: 340px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  color: #1f2937; /* dark text for readability */
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+}
+
+/* Title */
+h1 {
+  margin-bottom: 20px;
+  font-size: 26px;
+  color: #0f172a;
+}
+
+/* Input */
+input {
+  padding: 10px;
+  width: 65%;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.8);
+  color: #111827;
+  font-size: 14px;
+}
+
+/* Button */
+button {
+  padding: 10px 14px;
+  margin-left: 5px;
+  border: none;
+  border-radius: 10px;
+  background: #4a90e2;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+button:hover {
+  background: #357abd;
+  transform: translateY(-1px);
+}
+
+/* Weather box */
+.weather-box {
+  margin-top: 20px;
+}
+
+.weather-box h2 {
+  margin-bottom: 5px;
+  font-size: 22px;
+  color: #0f172a;
+}
+
+.weather-box p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #334155;
+}
+
+/* Weather icon */
+.weather-icon {
+  width: 90px;
+  margin-top: 10px;
+}
+
+/* Small responsiveness */
+@media (max-width: 400px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  input {
+    width: 60%;
+  }
+}
